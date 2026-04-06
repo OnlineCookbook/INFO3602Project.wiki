@@ -7,7 +7,7 @@
 > - [x] **User Roles and permissions**
 > - [x] **Hosting the site**
 
-## Jonathan Persad  |816039847
+## Jonathan Persad  | 816039847
 > - [x] **Recipe system development (submission, categories, single page)**
 > - [x] **User interaction features (comments, ratings, trending recipes)**
 > - [x] **Frontend enhancements (navigation dropdown, breadcrumbs, UI updates)**
