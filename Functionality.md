@@ -16,3 +16,16 @@ The recipe listing page uses a filtered query to display recipes based on catego
 
 # User Roles
 
+
+
+## User Interaction and Content Contribution
+
+The website allows users to actively participate through:
+* Frontend recipe submission
+* Commenting on recipes
+* Rating recipes using a star-based system
+
+These features were implemented to support user-generated content, ensuring the platform is dynamic and continuously evolving.
+
+# Search Functionality
+
