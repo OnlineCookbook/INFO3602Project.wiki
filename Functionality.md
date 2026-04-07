@@ -29,3 +29,13 @@ These features were implemented to support user-generated content, ensuring the 
 
 # Search Functionality
 
+The website includes search capabilities that allow users to quickly locate recipes based on keywords. Users can search for recipes by title or relevant terms, improving accessibility and navigation.
+
+## Navigation and Content Accessibility
+
+To further improve usability, the website includes:
+* Structured menus for easy navigation
+* Categorized content organization
+* Breadcrumb navigation to indicate user location within the site
+
+These features work together to enhance the overall user experience by making content easy to locate and explore.
