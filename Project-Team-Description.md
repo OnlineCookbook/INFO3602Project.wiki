@@ -1,4 +1,14 @@
 ## Shania Ramkellawan | 816035061
+**Roles:**
+
+> - [x] **Developed core pages including the Home page, Recipe Listing (archive), and Submit Recipe page**
+> - [x] **Implemented the Recipes custom post type and structured how recipe data is stored and displayed**
+> - [x] **Built the recipe archive with filtering, search, and pagination (partially completed)**
+> - [x] **Created page-submit-recipe.php for frontend recipe submission**
+> - [x] **Used WP_Query to display featured and trending recipes on the home page**
+> - [x] **Designed and structured the homepage layout, including featured sections and navigation flow**
+> - [x] **Worked on content organization and how recipes are presented across pages**
+> - [x] **Assisted with frontend features such as registration and comments (partially implemented)**
 
 ## Adana Bryan | 816040793 
 **Roles:**
