@@ -14,6 +14,7 @@
 
 1. Submit a Pairing - form for user to combine two recipes from the site into a pairing
 
+Sitemap Diagram:
 Home
  ├── Recipes
  │    └── Single Recipe
