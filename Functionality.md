@@ -4,7 +4,14 @@
 
 # User Roles
 
+* Regular User (Unauthenticated User)
+A regular user is any visitor who is not logged into the site. These users can browse the website, view recipes, comment on recipes, and navigate through different categories.
 
+* Authorized User (Authenticated User)
+An authorized user is a registered user who has logged into the system. These users have extended privileges, including the ability to submit recipes through the frontend submission form, provide ratings, and post tips and tricks.
+
+* Administrator
+The administrator role provides full control over the website. This includes managing recipes, approving or editing user-submitted content, managing users, and configuring site functionality.
 
 ## User Interaction and Content Contribution
 
