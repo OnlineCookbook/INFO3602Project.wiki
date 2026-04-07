@@ -43,3 +43,8 @@ The submission page templates are used for pages like “Submit a Recipe,” “
 The home page template is used for the landing page and is designed to highlight featured recipes, trending dishes, and important sections of the website. It acts as the main entry point and guides users to other parts of the site.
 
 These templates help maintain consistency across the website while still allowing each type of content to be displayed in the most suitable way.
+
+Page template flow diagram:
+<img width="900" height="800" alt="Page template flow diagram" src="https://github.com/user-attachments/assets/b77affb4-e111-4a8b-9058-c68554295b39" />
+
+
