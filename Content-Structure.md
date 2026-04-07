@@ -16,7 +16,6 @@
 
 
 # Content Type
-Content Types
 
 The website uses different content types to organize the information clearly and make it easier to manage. The platform uses multiple content types to display various types of user-generated material.
 
