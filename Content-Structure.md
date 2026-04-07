@@ -14,6 +14,17 @@
 
 1. Submit a Pairing - form for user to combine two recipes from the site into a pairing
 
+Home
+ ├── Recipes
+ │    └── Single Recipe
+ ├── Tips & Tricks
+ │    └── Single Tip
+ ├── Pairings
+ │    └── Single Pairing
+ ├── Submit Recipe
+ ├── Submit Tip
+ └── Submit Pairing
+
 
 # Content Type
 
