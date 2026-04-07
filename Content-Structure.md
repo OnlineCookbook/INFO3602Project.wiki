@@ -16,7 +16,7 @@
 
 Sitemap Diagram:
 
-<img width="1361" height="1155" alt="Website structure flowchart infographic" src="https://github.com/user-attachments/assets/0ef6dbf4-e456-45db-bdb2-78cc46ada5a0" />
+<img width="900" height="800" alt="Website structure flowchart infographic" src="https://github.com/user-attachments/assets/0ef6dbf4-e456-45db-bdb2-78cc46ada5a0" />
 
 
 # Content Type
