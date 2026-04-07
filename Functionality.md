@@ -1,6 +1,6 @@
 # Custom Queries and Dynamic Content Retrieval
 
-[[]]
+[[Custom queries]]
 
 The website utilizes custom queries implemented through WP_Query to dynamically retrieve and display recipe data. These queries allow for curated and filtered content presentation across different sections of the site.
 
