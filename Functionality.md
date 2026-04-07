@@ -13,3 +13,6 @@ This query displays recipes based on popularity metrics such as ratings or views
 ### Filtered Recipe Archive
 
 The recipe listing page uses a filtered query to display recipes based on categories or other criteria. This improves usability by allowing users to browse recipes according to their preferences.
+
+# User Roles
+
