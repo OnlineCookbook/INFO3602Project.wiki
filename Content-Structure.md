@@ -31,7 +31,7 @@ The Pairings content type is used to combine recipes into a full meal idea. This
 
 Overall, separate content types enable website organizers to maintain organized content which helps users find and filter different content types while interacting with the site.
 
-<img width="900" height="800" alt="image" src="https://github.com/user-attachments/assets/610c403c-fe70-4a42-92bd-d8cd7eba8eb2" />
+<img width="900" height="650" alt="image" src="https://github.com/user-attachments/assets/610c403c-fe70-4a42-92bd-d8cd7eba8eb2" />
 
 # Page Templates
 Different page templates are used across the website to control how content is displayed, while still keeping a consistent design.
